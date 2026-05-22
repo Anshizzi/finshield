@@ -13,3 +13,9 @@ data/processed/
 *.pkl
 *.joblib
 .ipynb_checkpoints/
+
+__pycache__/
+*.pkl
+.env
+venv/
+data
