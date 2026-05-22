@@ -14,7 +14,6 @@ from sklearn.metrics import (
 )
 
 # LOAD + FEATURE ENGINEERING
-
 def load_and_engineer_data():
 
     transaction_df = pd.read_csv("data/train_transaction.csv")

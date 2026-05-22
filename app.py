@@ -12,11 +12,7 @@ from engine import (
     explainer,
 )
 
-
-# =========================================================
 # PAGE CONFIG
-# =========================================================
-
 st.set_page_config(
     layout="wide",
     page_title="FinShield Engine",
@@ -25,11 +21,7 @@ st.set_page_config(
 
 st.title("FinShield — AML/Fraud Detection & Risk Scoring Engine")
 
-
-# =========================================================
 # METRICS
-# =========================================================
-
 col1, col2, col3, col4 = st.columns(4)
 
 col1.metric(
@@ -56,17 +48,11 @@ col4.metric(
 st.markdown("---")
 
 
-# =========================================================
 # MAIN LAYOUT
-# =========================================================
-
 left_col, right_col = st.columns([3, 2])
 
 
-# =========================================================
 # TABLE
-# =========================================================
-
 with left_col:
 
     st.subheader("Real-Time Risk Alert Ledger")
@@ -107,10 +93,7 @@ with left_col:
     )
 
 
-# =========================================================
 # SHAP INVESTIGATION PANEL
-# =========================================================
-
 with right_col:
 
     st.subheader("SHAP Explainability & Risk Triage")
@@ -169,11 +152,7 @@ with right_col:
     else:
         st.info("Transaction ID not found")
 
-
-# =========================================================
 # RISK DISTRIBUTION
-# =========================================================
-
 st.markdown("---")
 
 st.subheader("Fraud Risk Score Distribution")
